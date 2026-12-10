@@ -1,0 +1,395 @@
+{
+  "version": 2,
+  "theme": {
+    "preset": "flame",
+    "colors": {
+      "ink": "#120c0a",
+      "paper": "#ffffff",
+      "cream": "#fdf6f1",
+      "dark": "#0b0706",
+      "accent": "#d93a00",
+      "accent2": "#ff5a1f",
+      "hot": "#ff8a00",
+      "glow": "#ffc247",
+      "muted": "#a39890",
+      "ok": "#39ff70"
+    },
+    "embers": true,
+    "grain": true
+  },
+  "seo": {
+    "title": "Vanflame · Full-Stack Developer and Systems Builder",
+    "description": "Web apps, systems, APIs, IoT firmware, and automation, built end to end."
+  },
+  "brand": {
+    "alias": "Van*flame*",
+    "logoText": "vanflame",
+    "roles": [
+      "Full-Stack Developer",
+      "Systems & IoT Builder"
+    ],
+    "tagline": "I build the systems behind the business: apps, payments, devices, and the glue between them.",
+    "base": "Remote",
+    "reach": "Working worldwide",
+    "available": true,
+    "availableLabel": "Available for select projects",
+    "showAlias": true,
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/Vanflame",
+        "hidden": false
+      }
+    ],
+    "logo": {
+      "mode": "emblem",
+      "emblem": "realfire",
+      "image": "",
+      "showText": true
+    }
+  },
+  "gate": {
+    "enabled": false,
+    "kicker": "File access · identity protected",
+    "title": "Enter the\n*archive*",
+    "button": "Enter the archive",
+    "note": "Best experienced with sound on.",
+    "audioSrc": "",
+    "music": "off",
+    "volume": 0.5
+  },
+  "hero": {
+    "word": "SYSTEMS",
+    "script": "Hey, I'm",
+    "fileNo": "FILE № 0001",
+    "stamp": "ALIAS ONLY",
+    "status": "OPEN FOR WORK",
+    "scrollLabel": "Scroll the archive"
+  },
+  "sections": {
+    "work": {
+      "show": true,
+      "num": "01",
+      "eyebrow": "Selected work",
+      "side": "Systems & Builds",
+      "title": "selected systems that pull\n*their own weight*",
+      "watermark": "",
+      "folderLabel": "PUBLIC PROJECT ARCHIVE"
+    },
+    "about": {
+      "show": true,
+      "num": "02",
+      "eyebrow": "Behind the work",
+      "title": "clean code is the minimum.\n*making it work for the business is the job.*",
+      "watermark": "INTENT.",
+      "body": [
+        "I'm a **full-stack developer and systems builder**. I build the parts of a business people don't see: the apps, the payment flows, the SMS gateways, the devices, and the automations that connect them.",
+        "I work where product, code and hardware meet.",
+        "That means I don't just ship features and call it done.",
+        "I start with the problem.\nThen the people using it.\nThe data moving through it.\nWhere it breaks.\nAnd what downtime costs.",
+        "Then I build what actually needs to exist. It doesn't matter whether that's a dashboard, an API, a bot or a circuit board. The rule stays the same:"
+      ],
+      "rule": "If it doesn't keep the business running, it doesn't ship.",
+      "facts": [
+        {
+          "icon": "▮▮▮",
+          "title": "3+ YEARS",
+          "sub": "Shipping code on GitHub"
+        },
+        {
+          "icon": "◈",
+          "title": "WEB / SYSTEMS\nIOT / AUTOMATION",
+          "sub": ""
+        },
+        {
+          "icon": "◎",
+          "title": "Remote → Worldwide",
+          "sub": ""
+        }
+      ],
+      "diagram": {
+        "layers": [
+          "interface",
+          "logic",
+          "data",
+          "device"
+        ],
+        "callouts": [
+          "PRODUCT\nTHINKING",
+          "CLEAN\nINTERFACES",
+          "PAYMENTS\n& APIS",
+          "FIRMWARE\n& IOT"
+        ]
+      }
+    },
+    "services": {
+      "show": true,
+      "num": "03",
+      "eyebrow": "What I do",
+      "side": "Systems & Builds",
+      "title": "more than code.\nthe *whole* system.",
+      "lede": "From the screen people tap to the server, the payment and the device behind it, built so it's simple to use and hard to break.",
+      "watermark": ""
+    },
+    "process": {
+      "show": true,
+      "num": "04",
+      "eyebrow": "How I work",
+      "title": "nothing is random.\n*every step has a reason.*",
+      "lede": "**I don't open the editor and hope it works.**\nWe start with the problem, map the flow, design the system around it, then build and test it properly.",
+      "watermark": "PROCESS"
+    },
+    "proof": {
+      "show": true,
+      "num": "05",
+      "eyebrow": "Proof in systems",
+      "side": "Systems & Builds",
+      "title": "anyone can make it run once.\nthis is the part *that counts.*",
+      "lede": "A few numbers behind the work. Client and operational details stay private.",
+      "note": "Clients are anonymised to protect their privacy and mine.",
+      "watermark": "PROOF"
+    },
+    "contact": {
+      "show": true,
+      "title": "explore the public archive.\nprivate systems stay *protected.*",
+      "lede": "The GitHub profile contains selected public-safe work. Production client systems, internal tooling and operational details remain private by design.",
+      "watermark": "LET'S WORK",
+      "button": {
+        "label": "view github profile",
+        "sublabel": "Profile notes, repository focus and public project direction.",
+        "url": "https://github.com/Vanflame",
+        "action": "link"
+      },
+      "tags": "WEB APPS / SYSTEMS / IOT",
+      "avail": "Remote · working worldwide.",
+      "ticket": {
+        "fileNo": "FILE № 0002",
+        "label": "YOUR PROJECT",
+        "rows": [
+          {
+            "k": "IDEA",
+            "v": ""
+          },
+          {
+            "k": "USERS",
+            "v": ""
+          },
+          {
+            "k": "STACK",
+            "v": "Web / API / Device"
+          },
+          {
+            "k": "GOAL",
+            "v": "Ship it. Keep it running."
+          }
+        ],
+        "status": "PUBLIC ARCHIVE ●",
+        "foot": "ADMIT ONE · SERIOUS BUILDS ONLY"
+      }
+    },
+    "footer": {
+      "line1": "© {year} · {alias}. All rights reserved.",
+      "line2": "**Designed and built in-house.** The person stays private."
+    }
+  },
+  "projects": [
+    {
+      "title": "pc shop pos",
+      "client": "PC retail shop",
+      "description": "Point-of-sale with inventory, quotations and a separate backend service.",
+      "type": [
+        "POS system",
+        "Inventory",
+        "Quotations"
+      ],
+      "platform": "React · Bun",
+      "image": "/assets/img/projects/dpc-nexus-pos.webp",
+      "url": "https://site-sandy-beta-77.vercel.app",
+      "accent": "#1d1530",
+      "featured": true,
+      "hidden": false
+    },
+    {
+      "title": "pc builder plugin",
+      "client": "PC retail shop",
+      "description": "WordPress PC configurator: real WooCommerce catalog, compatibility checks, saved builds and branded quotations.",
+      "type": [
+        "WordPress plugin",
+        "REST API",
+        "Configurator"
+      ],
+      "platform": "PHP · Vercel",
+      "image": "/assets/img/projects/pc-builder-plugin.webp",
+      "url": "https://pc-builder-plugin-gamma.vercel.app",
+      "accent": "#0f2420",
+      "featured": false,
+      "hidden": false
+    },
+    {
+      "title": "pc builder api",
+      "client": "PC retail shop",
+      "description": "Serverless API behind the configurator: cached catalog, search, compatibility scoring and licensing.",
+      "type": [
+        "REST API",
+        "Serverless",
+        "Caching"
+      ],
+      "platform": "Node.js · Vercel KV",
+      "image": "/assets/img/projects/pc-builder-api.webp",
+      "url": "https://dream-pc-builder-api-peach.vercel.app",
+      "accent": "#1a1430",
+      "featured": false,
+      "hidden": false
+    },
+    {
+      "title": "gsm sms gateway",
+      "client": "Own build",
+      "description": "Firmware that turns SIM800 GSM modules into a managed messaging gateway for controlled deployments.",
+      "type": [
+        "Firmware",
+        "IoT",
+        "SMS gateway"
+      ],
+      "platform": "C++ · SIM800",
+      "image": "/assets/img/projects/sim800-gateway.webp",
+      "url": "https://sim800-gateway.vercel.app",
+      "accent": "#2a1a08",
+      "featured": false,
+      "hidden": false
+    },
+    {
+      "title": "iot noise monitor",
+      "client": "Academic project",
+      "description": "Noise-level sensor with on-device web UI and a live monitoring site.",
+      "type": [
+        "IoT",
+        "Sensors",
+        "Web dashboard"
+      ],
+      "platform": "Arduino · Web",
+      "image": "/assets/img/projects/noise-monitor.webp",
+      "url": "https://noise-monitoring-iot.vercel.app",
+      "accent": "#101c2e",
+      "featured": false,
+      "hidden": false
+    },
+    {
+      "title": "pharma direct",
+      "client": "B2B pharma distributor",
+      "description": "B2B pharmaceutical ordering for pharmacies: molecule search, voice orders, store credit limits and same-day dispatch.",
+      "type": [
+        "B2B e-commerce",
+        "Ordering",
+        "Admin panel"
+      ],
+      "platform": "JavaScript · Firebase",
+      "image": "/assets/img/projects/pharma-direct.webp",
+      "url": "https://pharma-direct.vercel.app",
+      "accent": "#0d2a2a",
+      "featured": false,
+      "hidden": false
+    }
+  ],
+  "services": [
+    {
+      "title": "web apps",
+      "script": "",
+      "hook": "For ideas that need to become a real product.",
+      "body": "Dashboards, portals, POS systems, admin panels and SaaS: fast, responsive and easy to run.",
+      "tags": "Next.js / React / Node",
+      "hidden": false
+    },
+    {
+      "title": "systems & apis",
+      "script": "",
+      "hook": "The money and messages have to move without anyone touching them.",
+      "body": "Payment flows (QR Ph, e-wallets), OTP and SMS, webhooks, integrations and the backend that ties them together.",
+      "tags": "APIs / Payments / Integrations",
+      "hidden": false
+    },
+    {
+      "title": "iot builds",
+      "script": "Custom",
+      "hook": "When software alone isn't enough, I build the device too.",
+      "body": "ESP32 and GSM hardware, firmware, sensors, and the dashboards that monitor them.",
+      "tags": "C++ / ESP32 / GSM",
+      "hidden": false
+    },
+    {
+      "title": "automation",
+      "script": "",
+      "hook": "If someone does it by hand every day, it can probably run itself.",
+      "body": "Bots, browser extensions, scripts, scheduled jobs and AI features that save hours every week.",
+      "tags": "Bots / Extensions / AI",
+      "hidden": false
+    }
+  ],
+  "process": [
+    {
+      "title": "diagnose",
+      "hook": "Get clear on what we're really solving.",
+      "body": "The problem, the users, the data, the constraints, and what's breaking right now.",
+      "hidden": false
+    },
+    {
+      "title": "map",
+      "hook": "Plan the flow before writing a single line.",
+      "body": "Screens, endpoints, data models, edge cases, and how everything talks to everything else.",
+      "hidden": false
+    },
+    {
+      "title": "design",
+      "hook": "Make it obvious to use.",
+      "body": "Clear interfaces, sensible defaults, and every screen built around the task it's for.",
+      "hidden": false
+    },
+    {
+      "title": "build",
+      "hook": "Turn the plan into something that works.",
+      "body": "Web, backend, firmware or a mix, whatever the project actually needs.",
+      "hidden": false
+    },
+    {
+      "title": "connect",
+      "hook": "Make sure nothing breaks between systems.",
+      "body": "Payments, SMS, webhooks, auth, databases and third-party APIs, wired up and monitored.",
+      "hidden": false
+    },
+    {
+      "title": "launch",
+      "hook": "Test it, try to break it, fix it. Then ship.",
+      "body": "Desktop, mobile, devices, error handling and the whole user journey checked before go-live.",
+      "hidden": false
+    }
+  ],
+  "testimonials": [],
+  "stats": [
+    {
+      "value": 50,
+      "prefix": "",
+      "suffix": "+",
+      "label": "repositories built",
+      "sub": "Web apps, APIs, firmware, bots and extensions.",
+      "hidden": false
+    },
+    {
+      "value": 6,
+      "prefix": "",
+      "suffix": "",
+      "label": "featured systems",
+      "sub": "Selected public-safe case studies.",
+      "hidden": false
+    },
+    {
+      "value": 3,
+      "prefix": "",
+      "suffix": "+",
+      "label": "years shipping code",
+      "sub": "From idea through launch and after.",
+      "hidden": false
+    }
+  ],
+  "identity": {
+    "mode": "faceless"
+  }
+}

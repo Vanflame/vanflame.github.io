@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vanflame · Portfolio</title>
+  <meta name="description" content="Web apps, payment and SMS systems, IoT firmware and automation, built end to end.">
+  <!-- Privacy: no author / no personal name in meta. og:image must be an abstract graphic, never a photo. -->
+  <meta property="og:title" content="Vanflame · Portfolio">
+  <meta property="og:description" content="Systems that pull their own weight.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#120c0a">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=JetBrains+Mono:wght@500;700&family=Manrope:wght@400;500;700&family=Mr+Dafoe&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <!-- applies the cached theme + logo before first paint (no orange flash) -->
+  <script src="/assets/js/emblem.js"></script>
+</head>
+<body>
+  <!-- Everything below is rendered from static content.json by site.js -->
+  <div class="boot" id="boot"><div class="boot__mark" id="boot-mark"></div></div>
+  <script>(function(){var c=window.VF_BOOT&&VF_BOOT.load();var m=document.getElementById("boot-mark");if(m&&window.VF_EMBLEM_SVG){var l=(c&&c.logo)||{};m.innerHTML=l.mode==="image"&&l.image?'<img alt="" src="'+String(l.image).replace(/"/g,"")+'">':VF_EMBLEM_SVG(l,c&&c.colors,c&&c.name);}})();</script>
+
+  <div class="gate" id="gate" hidden></div>
+  <header class="hero" id="top"></header>
+  <main id="main"></main>
+
+  <div class="cursor mono" id="cursor" aria-hidden="true"></div>
+  <button class="music mono" id="music" type="button" hidden aria-label="Play soundtrack"></button>
+  <audio id="audio" loop preload="none"></audio>
+
+  <script src="/assets/js/themes.js"></script>
+  <script src="/assets/js/soundtrack.js"></script>
+  <script src="/assets/js/site.js"></script>
+</body>
+</html>
