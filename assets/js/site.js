@@ -216,7 +216,6 @@
             <div class="folder__tab mono"><span class="dot"></span> ${esc(s.folderLabel || "PROJECT ARCHIVE")} <span class="folder__count">${list.length} FILE${list.length === 1 ? "" : "S"}</span></div>
             <div class="folder__shell">
               <div class="folder__scroll" id="projects">${list.length ? list.map((p, i) => projectCard(p, i, stackLabels)).join("") : `<p class="folder__empty mono">No projects yet. Add some in the CMS.</p>`}</div>
-              ${list.length > 2 ? `<p class="folder__hint mono">Scroll to explore ↓</p>` : ""}
             </div>
           </div>
         </div>
