@@ -72,7 +72,7 @@
       "num": "01",
       "eyebrow": "Selected work",
       "side": "Systems & Builds",
-      "title": "selected systems that pull\n*their own weight*",
+      "title": "work that pulls\n*its own weight*",
       "watermark": "",
       "folderLabel": "PUBLIC PROJECT ARCHIVE"
     },
@@ -205,7 +205,7 @@
     {
       "title": "pc shop pos",
       "client": "PC retail shop",
-      "description": "Point-of-sale with inventory, quotations and a separate backend service.",
+      "description": "Point-of-sale, inventory, quotations and backend operations for a PC retail workflow.",
       "type": [
         "POS system",
         "Inventory",
@@ -226,7 +226,7 @@
     {
       "title": "pc builder plugin",
       "client": "PC retail shop",
-      "description": "WordPress PC configurator: real WooCommerce catalog, compatibility checks, saved builds and branded quotations.",
+      "description": "WooCommerce PC configurator with compatibility checks, saved builds and branded quotations.",
       "type": [
         "WordPress plugin",
         "REST API",
@@ -247,7 +247,7 @@
     {
       "title": "pc builder api",
       "client": "PC retail shop",
-      "description": "Serverless API behind the configurator: cached catalog, search, compatibility scoring and licensing.",
+      "description": "Serverless catalog, search, compatibility scoring and licensing API.",
       "type": [
         "REST API",
         "Serverless",
@@ -266,29 +266,9 @@
       ]
     },
     {
-      "title": "gsm sms gateway",
-      "client": "Own build",
-      "description": "Firmware that turns SIM800 GSM modules into a managed messaging gateway for controlled deployments.",
-      "type": [
-        "Firmware",
-        "IoT",
-        "SMS gateway"
-      ],
-      "platform": "C++ · SIM800",
-      "image": "/assets/img/projects/sim800-gateway.webp",
-      "url": "https://sim800-gateway.vercel.app",
-      "accent": "#2a1a08",
-      "featured": false,
-      "hidden": false,
-      "stackIcons": [
-        "cplusplus",
-        "arduino"
-      ]
-    },
-    {
       "title": "iot noise monitor",
       "client": "Academic project",
-      "description": "Noise-level sensor with on-device web UI and a live monitoring site.",
+      "description": "Noise-level sensing with device UI and live monitoring dashboard.",
       "type": [
         "IoT",
         "Sensors",
@@ -309,7 +289,7 @@
     {
       "title": "pharma direct",
       "client": "B2B pharma distributor",
-      "description": "B2B pharmaceutical ordering for pharmacies: molecule search, voice orders, store credit limits and same-day dispatch.",
+      "description": "B2B pharmaceutical ordering, catalog search, account limits and dispatch workflow.",
       "type": [
         "B2B e-commerce",
         "Ordering",
@@ -324,6 +304,26 @@
       "stackIcons": [
         "javascript",
         "firebase"
+      ]
+    },
+    {
+      "title": "gsm sms gateway",
+      "client": "Own build",
+      "description": "Managed messaging gateway firmware for controlled SIM800 deployments.",
+      "type": [
+        "Firmware",
+        "IoT",
+        "SMS gateway"
+      ],
+      "platform": "C++ · SIM800",
+      "image": "/assets/img/projects/sim800-gateway.webp",
+      "url": "https://sim800-gateway.vercel.app",
+      "accent": "#2a1a08",
+      "featured": false,
+      "hidden": false,
+      "stackIcons": [
+        "cplusplus",
+        "arduino"
       ]
     }
   ],

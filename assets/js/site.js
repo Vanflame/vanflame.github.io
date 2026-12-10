@@ -191,10 +191,14 @@
       return img ? `<li title="${esc(label)}">${img}<span class="sr-only">${esc(label)}</span></li>` : "";
     }).filter(Boolean);
     return `
-      <${tag} class="pcard ${p.featured ? "pcard--lg" : ""}"${href} data-link="${link ? 1 : 0}">
-        <span class="pcard__num">${pad(i + 1)}</span>
-        <ul class="pcard__tags mono">${types.map((t) => `<li>${esc(t)}</li>`).join("")}</ul>
-        ${p.platform ? `<span class="pcard__platform mono">${esc(p.platform)}</span>` : ""}
+      <${tag} class="pcard ${p.featured ? "pcard--lg" : ""}"${href} data-link="${link ? 1 : 0}" style="--i:${i}">
+        <span class="pcard__num" aria-hidden="true">${pad(i + 1)}</span>
+        <header class="pcard__head">
+          <div class="pcard__spec">
+            <ul class="pcard__tags mono">${types.map((t) => `<li>${esc(t)}</li>`).join("")}</ul>
+            ${p.platform ? `<span class="pcard__platform mono">${esc(p.platform)}</span>` : ""}
+          </div>
+        </header>
         <div class="laptop"><div class="laptop__screen">${screen}</div><div class="laptop__base"></div></div>
         <div class="pcard__foot">
           <h3>${esc(p.title)}</h3>
@@ -554,7 +558,17 @@
     })(t0);
   }
 
+  function archiveRail() {
+    if (reduceMotion) return;
+    const shell = $(".folder__shell");
+    if (!shell) return;
+    const r = shell.getBoundingClientRect(), mid = window.innerHeight * 0.62;
+    const p = Math.min(1, Math.max(0, (mid - r.top) / r.height));
+    shell.style.setProperty("--rail-y", `${(p * 194).toFixed(1)}%`);
+  }
+
   function timeline() {
+    archiveRail();
     const steps = $("#steps");
     if (!steps) return;
     const r = steps.getBoundingClientRect(), mid = window.innerHeight * 0.55;
