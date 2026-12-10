@@ -124,7 +124,7 @@
     },
     "services": {
       "show": true,
-      "num": "03",
+      "num": "04",
       "eyebrow": "What I do",
       "side": "Systems & Builds",
       "title": "more than code.\nthe *whole* system.",
@@ -133,7 +133,7 @@
     },
     "process": {
       "show": true,
-      "num": "04",
+      "num": "05",
       "eyebrow": "How I work",
       "title": "nothing is random.\n*every step has a reason.*",
       "lede": "**I don't open the editor and hope it works.**\nWe start with the problem, map the flow, design the system around it, then build and test it properly.",
@@ -141,7 +141,7 @@
     },
     "proof": {
       "show": true,
-      "num": "05",
+      "num": "06",
       "eyebrow": "Proof in systems",
       "side": "Systems & Builds",
       "title": "anyone can make it run once.\nthis is the part *that counts.*",
@@ -190,6 +190,15 @@
     "footer": {
       "line1": "© {year} · {alias}. All rights reserved.",
       "line2": "**Designed and built in-house.** The person stays private."
+    },
+    "stack": {
+      "show": true,
+      "num": "03",
+      "eyebrow": "Interactive stack",
+      "side": "Languages & Platforms",
+      "title": "the tools are not decoration.\nthey are *leverage.*",
+      "lede": "Filter the stack, then select a tool to see where it fits in real systems. Icons are local assets, so the page does not depend on a third-party CDN.",
+      "watermark": "STACK"
     }
   },
   "projects": [
@@ -207,7 +216,12 @@
       "url": "https://site-sandy-beta-77.vercel.app",
       "accent": "#1d1530",
       "featured": true,
-      "hidden": false
+      "hidden": false,
+      "stackIcons": [
+        "react",
+        "typescript",
+        "bun"
+      ]
     },
     {
       "title": "pc builder plugin",
@@ -223,7 +237,12 @@
       "url": "https://pc-builder-plugin-gamma.vercel.app",
       "accent": "#0f2420",
       "featured": false,
-      "hidden": false
+      "hidden": false,
+      "stackIcons": [
+        "php",
+        "wordpress",
+        "woocommerce"
+      ]
     },
     {
       "title": "pc builder api",
@@ -239,7 +258,12 @@
       "url": "https://dream-pc-builder-api-peach.vercel.app",
       "accent": "#1a1430",
       "featured": false,
-      "hidden": false
+      "hidden": false,
+      "stackIcons": [
+        "nodedotjs",
+        "typescript",
+        "vercel"
+      ]
     },
     {
       "title": "gsm sms gateway",
@@ -255,7 +279,11 @@
       "url": "https://sim800-gateway.vercel.app",
       "accent": "#2a1a08",
       "featured": false,
-      "hidden": false
+      "hidden": false,
+      "stackIcons": [
+        "cplusplus",
+        "arduino"
+      ]
     },
     {
       "title": "iot noise monitor",
@@ -271,7 +299,12 @@
       "url": "https://noise-monitoring-iot.vercel.app",
       "accent": "#101c2e",
       "featured": false,
-      "hidden": false
+      "hidden": false,
+      "stackIcons": [
+        "cplusplus",
+        "arduino",
+        "javascript"
+      ]
     },
     {
       "title": "pharma direct",
@@ -287,7 +320,11 @@
       "url": "https://pharma-direct.vercel.app",
       "accent": "#0d2a2a",
       "featured": false,
-      "hidden": false
+      "hidden": false,
+      "stackIcons": [
+        "javascript",
+        "firebase"
+      ]
     }
   ],
   "services": [
@@ -391,5 +428,169 @@
   ],
   "identity": {
     "mode": "faceless"
-  }
+  },
+  "stackGroups": [
+    {
+      "id": "language",
+      "label": "Languages"
+    },
+    {
+      "id": "interface",
+      "label": "Interface"
+    },
+    {
+      "id": "backend",
+      "label": "Backend"
+    },
+    {
+      "id": "data",
+      "label": "Data"
+    },
+    {
+      "id": "device",
+      "label": "Devices"
+    },
+    {
+      "id": "platform",
+      "label": "Platforms"
+    }
+  ],
+  "stack": [
+    {
+      "slug": "javascript",
+      "name": "JavaScript",
+      "group": "language",
+      "use": "Product logic",
+      "detail": "Interfaces, service logic, automation tooling and fast prototypes that need to become real products.",
+      "hidden": false
+    },
+    {
+      "slug": "typescript",
+      "name": "TypeScript",
+      "group": "language",
+      "use": "Safer systems",
+      "detail": "Typed application code for dashboards, APIs and systems that need safer maintenance as they grow.",
+      "hidden": false
+    },
+    {
+      "slug": "php",
+      "name": "PHP",
+      "group": "language",
+      "use": "Commerce plugins",
+      "detail": "WordPress and WooCommerce extensions where the store, catalog and business rules already live.",
+      "hidden": false
+    },
+    {
+      "slug": "cplusplus",
+      "name": "C++",
+      "group": "language",
+      "use": "Firmware",
+      "detail": "Device firmware for constrained hardware, serial protocols, sensors and always-on infrastructure.",
+      "hidden": false
+    },
+    {
+      "slug": "react",
+      "name": "React",
+      "group": "interface",
+      "use": "Product interfaces",
+      "detail": "Component-driven interfaces for operational dashboards, point-of-sale flows and customer-facing tools.",
+      "hidden": false
+    },
+    {
+      "slug": "nextdotjs",
+      "name": "Next.js",
+      "group": "interface",
+      "use": "Full-stack apps",
+      "detail": "Server-rendered product apps, admin panels and customer portals with API routes and deployment-friendly structure.",
+      "hidden": false
+    },
+    {
+      "slug": "tailwindcss",
+      "name": "Tailwind CSS",
+      "group": "interface",
+      "use": "Design systems",
+      "detail": "Utility-first styling for consistent interfaces that can move quickly without becoming visually generic.",
+      "hidden": false
+    },
+    {
+      "slug": "nodedotjs",
+      "name": "Node.js",
+      "group": "backend",
+      "use": "APIs and services",
+      "detail": "Backend services, integrations, automation workers and API layers that connect product surfaces to operations.",
+      "hidden": false
+    },
+    {
+      "slug": "bun",
+      "name": "Bun",
+      "group": "backend",
+      "use": "Fast tooling",
+      "detail": "Fast JavaScript services and local tooling where startup speed and developer feedback matter.",
+      "hidden": false
+    },
+    {
+      "slug": "postgresql",
+      "name": "PostgreSQL",
+      "group": "data",
+      "use": "System of record",
+      "detail": "Relational data models, transactional workflows, reporting and operational records that need consistency.",
+      "hidden": false
+    },
+    {
+      "slug": "supabase",
+      "name": "Supabase",
+      "group": "data",
+      "use": "Managed backend",
+      "detail": "Postgres-backed application data, auth-adjacent workflows, realtime updates and rapid product infrastructure.",
+      "hidden": false
+    },
+    {
+      "slug": "firebase",
+      "name": "Firebase",
+      "group": "data",
+      "use": "Realtime apps",
+      "detail": "Realtime data and managed application infrastructure for customer-facing catalog and ordering systems.",
+      "hidden": false
+    },
+    {
+      "slug": "arduino",
+      "name": "Arduino",
+      "group": "device",
+      "use": "Connected hardware",
+      "detail": "Sensor devices, GSM hardware, firmware prototypes and the web dashboards used to monitor them.",
+      "hidden": false
+    },
+    {
+      "slug": "wordpress",
+      "name": "WordPress",
+      "group": "platform",
+      "use": "Storefronts",
+      "detail": "Business storefronts and plugin-driven systems where content, catalog and operations need to meet.",
+      "hidden": false
+    },
+    {
+      "slug": "woocommerce",
+      "name": "WooCommerce",
+      "group": "platform",
+      "use": "Commerce logic",
+      "detail": "Catalog-driven configurators, quotations, carts and product compatibility flows for retailers.",
+      "hidden": false
+    },
+    {
+      "slug": "vercel",
+      "name": "Vercel",
+      "group": "platform",
+      "use": "Deployment",
+      "detail": "Static sites, serverless APIs, previews and fast deployment workflows for product surfaces.",
+      "hidden": false
+    },
+    {
+      "slug": "github",
+      "name": "GitHub",
+      "group": "platform",
+      "use": "Delivery workflow",
+      "detail": "Repository management, GitHub Pages, release workflows and public-safe project presentation.",
+      "hidden": false
+    }
+  ]
 }

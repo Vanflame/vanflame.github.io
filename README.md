@@ -11,3 +11,7 @@ Serve this directory at the web root, then open the local URL. No build step is 
 ## Production
 
 Published through GitHub Pages at <https://vanflame.github.io/>.
+
+## Icon attribution
+
+Technology logos in `assets/img/stack/` are vendored from [Simple Icons](https://simpleicons.org/). The Simple Icons project is released under CC0, while the underlying marks remain trademarks of their respective owners. They are used here only to identify technologies.

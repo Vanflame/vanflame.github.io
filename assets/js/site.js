@@ -177,7 +177,7 @@
       <a class="hero__scroll mono" href="#work">${esc(h.scrollLabel)} <span aria-hidden="true">↓</span></a>`;
   }
 
-  function projectCard(p, i) {
+  function projectCard(p, i, stackLabels = {}) {
     const screen = p.image
       ? `<img src="${esc(safeUrl(p.image))}" alt="${esc(p.title)} preview" loading="lazy">`
       : `<div class="ph" style="${HEX.test(p.accent || "") ? `--pa:${p.accent}` : ""}"><span class="ph__nav"></span><span class="ph__h"></span><span class="ph__h2"></span><span class="ph__btn"></span><span class="ph__img"></span><span class="ph__label mono">PREVIEW SOON</span></div>`;
@@ -185,6 +185,11 @@
     const tag = link ? "a" : "article";
     const href = link ? ` href="${esc(safeUrl(p.url))}" target="_blank" rel="noopener"` : "";
     const types = Array.isArray(p.type) ? p.type : String(p.type || "").split(",").map((s) => s.trim()).filter(Boolean);
+    const icons = (Array.isArray(p.stackIcons) ? p.stackIcons : []).map((slug) => {
+      const label = stackLabels[slug] || slug;
+      const img = stackIconImg(slug, label);
+      return img ? `<li title="${esc(label)}">${img}<span class="sr-only">${esc(label)}</span></li>` : "";
+    }).filter(Boolean);
     return `
       <${tag} class="pcard ${p.featured ? "pcard--lg" : ""}"${href} data-link="${link ? 1 : 0}">
         <span class="pcard__num">${pad(i + 1)}</span>
@@ -195,12 +200,14 @@
           <h3>${esc(p.title)}</h3>
           ${p.description ? `<p class="pcard__desc">${fmt(p.description)}</p>` : ""}
           <p class="pcard__meta mono">${esc(p.client || "")}${p.client && types.length ? " · " : ""}${esc(types.join(" / "))}</p>
+          ${icons.length ? `<ul class="pcard__stack" aria-label="Technology stack">${icons.join("")}</ul>` : ""}
         </div>
       </${tag}>`;
   }
 
   function renderWork(c) {
     const s = c.sections.work, list = visible(c.projects);
+    const stackLabels = Object.fromEntries(visible(c.stack).map((x) => [x.slug, x.name]));
     return `
       <section class="sec sec--dark sec--glow" id="work">
         <div class="wrap">
@@ -208,7 +215,7 @@
           <div class="folder reveal">
             <div class="folder__tab mono"><span class="dot"></span> ${esc(s.folderLabel || "PROJECT ARCHIVE")} <span class="folder__count">${list.length} FILE${list.length === 1 ? "" : "S"}</span></div>
             <div class="folder__shell">
-              <div class="folder__scroll" id="projects">${list.length ? list.map(projectCard).join("") : `<p class="folder__empty mono">No projects yet. Add some in the CMS.</p>`}</div>
+              <div class="folder__scroll" id="projects">${list.length ? list.map((p, i) => projectCard(p, i, stackLabels)).join("") : `<p class="folder__empty mono">No projects yet. Add some in the CMS.</p>`}</div>
               ${list.length > 2 ? `<p class="folder__hint mono">Scroll to explore ↓</p>` : ""}
             </div>
           </div>
@@ -245,6 +252,109 @@
           </div>
         </div>
       </section>`;
+  }
+
+  function stackIconImg(slug, label, cls = "") {
+    const clean = String(slug || "").toLowerCase().replace(/[^a-z0-9]/g, "");
+    if (!clean) return "";
+    return `<img class="${esc(cls)}" src="/assets/img/stack/${clean}.svg" alt="${esc(label || clean)}" loading="lazy">`;
+  }
+
+  function stackDetailMarkup(item, groupLabel) {
+    if (!item) return "";
+    return `
+      <span class="stackdetail__icon">${stackIconImg(item.slug, item.name)}</span>
+      <span class="stackdetail__copy">
+        <span class="stackdetail__kicker mono">${esc(groupLabel)} / ${esc(item.use)}</span>
+        <b>${esc(item.name)}</b>
+        <span>${esc(item.detail)}</span>
+      </span>`;
+  }
+
+  function renderStack(c) {
+    const s = c.sections.stack, items = visible(c.stack), groups = visible(c.stackGroups);
+    if (!s || !items.length) return "";
+    const groupLabels = Object.fromEntries(groups.map((g) => [g.id, g.label]));
+    const initial = items.find((x) => x.slug === "react") || items[0];
+    const orbitItems = items.slice(0, 10);
+    const orbitStep = orbitItems.length ? 360 / orbitItems.length : 0;
+    return `
+      <section class="sec sec--dark stacksec" id="stack">
+        <div class="wrap">
+          ${head(s)}
+          <div class="stacklab reveal">
+            <div class="stackvisual" aria-hidden="true">
+              <span class="stackvisual__ring stackvisual__ring--outer"></span>
+              <span class="stackvisual__ring stackvisual__ring--inner"></span>
+              <span class="stackvisual__scan"></span>
+              <span class="stackvisual__core"><img src="/assets/img/fire-emblem.webp" alt="" loading="lazy"></span>
+              ${orbitItems.map((x, i) => `<span class="orbitpos" style="--a:${(i * orbitStep).toFixed(2)}deg;--d:${(2.6 + (i % 5) * .32).toFixed(2)}s"><span class="orbitpos__in">${stackIconImg(x.slug, x.name)}</span></span>`).join("")}
+            </div>
+            <div class="stackpanel">
+              <div class="stackfilter mono" role="group" aria-label="Filter technologies">
+                <button type="button" class="is-active" data-stack-filter="all" aria-pressed="true">All <span>${items.length}</span></button>
+                ${groups.map((g) => `<button type="button" data-stack-filter="${esc(g.id)}" aria-pressed="false">${esc(g.label)}</button>`).join("")}
+              </div>
+              <div class="stackgrid">
+                ${items.map((x) => `<button type="button" class="stackcard${x.slug === initial.slug ? " is-selected" : ""}" data-slug="${esc(x.slug)}" data-group="${esc(x.group)}" data-grouplabel="${esc(groupLabels[x.group] || x.group)}" data-name="${esc(x.name)}" data-use="${esc(x.use)}" data-detail="${esc(x.detail)}" aria-pressed="${x.slug === initial.slug ? "true" : "false"}" aria-label="Show ${esc(x.name)} details">
+                  <span class="stackcard__icon">${stackIconImg(x.slug, x.name)}</span>
+                  <span class="stackcard__name">${esc(x.name)}</span>
+                  <span class="stackcard__use mono">${esc(x.use)}</span>
+                </button>`).join("")}
+              </div>
+              <div class="stackdetail" id="stack-detail" aria-live="polite">${stackDetailMarkup(initial, groupLabels[initial.group] || initial.group)}</div>
+            </div>
+          </div>
+        </div>
+      </section>`;
+  }
+
+  function bindStack() {
+    const rootEl = $("#stack");
+    if (!rootEl) return;
+    const filterButtons = $$("[data-stack-filter]", rootEl);
+    const cards = $$(".stackcard", rootEl);
+    const detail = $("#stack-detail", rootEl);
+
+    const setDetail = (card) => {
+      cards.forEach((x) => {
+        const active = x === card;
+        x.classList.toggle("is-selected", active);
+        x.setAttribute("aria-pressed", active ? "true" : "false");
+      });
+      if (!detail) return;
+      const item = {
+        slug: card.dataset.slug,
+        name: card.dataset.name,
+        use: card.dataset.use,
+        detail: card.dataset.detail
+      };
+      detail.innerHTML = stackDetailMarkup(item, card.dataset.grouplabel || card.dataset.group || "stack");
+    };
+
+    filterButtons.forEach((btn) => btn.addEventListener("click", () => {
+      const filter = btn.dataset.stackFilter || "all";
+      filterButtons.forEach((x) => {
+        const active = x === btn;
+        x.classList.toggle("is-active", active);
+        x.setAttribute("aria-pressed", active ? "true" : "false");
+      });
+      cards.forEach((card) => {
+        const match = filter === "all" || card.dataset.group === filter;
+        card.classList.toggle("is-dimmed", !match);
+      });
+    }));
+
+    cards.forEach((card) => {
+      card.addEventListener("click", () => setDetail(card));
+      if (window.matchMedia("(pointer: fine)").matches) {
+        card.addEventListener("pointermove", (e) => {
+          const r = card.getBoundingClientRect();
+          card.style.setProperty("--mx", `${e.clientX - r.left}px`);
+          card.style.setProperty("--my", `${e.clientY - r.top}px`);
+        });
+      }
+    });
   }
 
   function renderServices(c) {
@@ -417,6 +527,8 @@
       render(); restart();
     }
 
+    bindStack();
+
     // reveal + count-ups
     io?.disconnect();
     io = new IntersectionObserver((entries) => {
@@ -545,7 +657,7 @@
     window.VF_SET_FAVICON?.(b.logo || {}, colors, name);
     if (!isPreview) window.VF_BOOT?.save(colors, b.logo || {}, name);
     const bm = $("#boot-mark"); if (bm) bm.innerHTML = markHTML(b, colors);
-    const order = [["work", renderWork], ["about", renderAbout], ["services", renderServices], ["process", renderProcess], ["proof", renderProof], ["contact", renderContact]];
+    const order = [["work", renderWork], ["about", renderAbout], ["stack", renderStack], ["services", renderServices], ["process", renderProcess], ["proof", renderProof], ["contact", renderContact]];
     $("#main").innerHTML = order.filter(([k]) => c.sections[k] && c.sections[k].show !== false).map(([, fn]) => fn(c)).join("");
     bind(c);
     gate(c);
