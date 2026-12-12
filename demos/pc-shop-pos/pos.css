@@ -61,3 +61,35 @@ body { background-image: linear-gradient(rgb(255 255 255 / .025) 1px, transparen
 .hardware-node.n3 { left: 8%; bottom: 14%; } .hardware-node.n4 { right: 8%; bottom: 14%; }
 @media (max-width: 980px) { .register-body, .workbench { grid-template-columns: 1fr; } .ticket { min-height: 330px; } .flow-rail { grid-template-columns: 1fr; } .flow-step:not(:last-child)::after { display: none; } }
 @media (max-width: 560px) { .product-grid { grid-template-columns: 1fr; } .hardware-node { position: static; margin: 14px; transform: none !important; } .hardware-diagram { min-height: 0; padding: 8px 0; } .hardware-diagram::before { display: none; } }
+:root {
+  --bg:#f1eadf; --surface:#fffaf1; --surface-raised:#fffdf7; --raised:rgb(27 22 15 / .055);
+  --input:#fff8ec; --text:#1e1a14; --muted:#70675a; --line:rgb(30 26 20 / .14); --line-strong:rgb(30 26 20 / .24);
+  --accent:#c75a1b; --accent-strong:#a94512; --on-accent:#fffaf1; --ok:#23794c; --warn:#a96e13;
+}
+body { background-image:linear-gradient(rgb(30 26 20 / .035) 1px, transparent 1px); background-size:100% 42px; }
+.hero { padding:58px 0 82px; }
+.hero-grid { grid-template-columns:1fr; gap:42px; }
+.pos-hero-visual { order:-1; }
+.hero-copy { display:grid; grid-template-columns:minmax(0,1.12fr) minmax(300px,.66fr); gap:0 56px; align-items:end; }
+.hero-copy .eyebrow { grid-column:1 / -1; }
+.hero-copy h1 { grid-column:1; }
+.hero-copy .lede { grid-column:2; margin:0; padding-top:10px; border-top:2px solid var(--accent); }
+.hero-copy .actions, .hero-copy .stat-row { grid-column:1 / -1; }
+.register { border-color:rgb(30 26 20 / .26); box-shadow:0 28px 70px rgb(55 36 16 / .18); }
+.register-top { background:#1f242b;color:#fff7ea; }
+.register-body { grid-template-columns:minmax(0,1.28fr) 310px; }
+.product-pane { background:#242a31; }
+.pos-search { background:#171c22;color:#aeb7c2;border-color:rgb(255 255 255 / .16); }
+.pos-search input { color:#fff8ec; }
+.product-key { background:#303842;border-color:rgb(255 255 255 / .11);color:#fff8ec; }
+.product-key .sku { color:#ffb36f; }
+.ticket { background:#fff8ec;color:#241d15; }
+.ticket-head p, .ticket-empty { color:#70675a; }
+.ticket-line { border-bottom-color:rgb(30 26 20 / .16); }
+.ticket-total { border-top-color:rgb(30 26 20 / .22); }
+.total-row span, .sale-status { color:#70675a; }
+.sale-status { color:var(--ok); }
+.info-card, .flow-step, .work-order, .hardware-diagram { box-shadow:none; }
+@media (max-width: 980px) { .hero-copy { grid-template-columns:1fr; } .hero-copy .lede { margin-top:14px; } .register-body { grid-template-columns:1fr; } }
+.register-body { min-height:400px; }
+.product-key { min-height:78px; }
