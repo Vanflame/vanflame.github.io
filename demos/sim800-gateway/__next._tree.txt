@@ -1,0 +1,4 @@
+:HL["/demos/sim800-gateway/_next/static/chunks/0fm-c5dmhh8c9.css","style"]
+:HL["/demos/sim800-gateway/_next/static/chunks/0fcfr3ycf3pkp.css","style"]
+:HL["https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap","style"]
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}},"staleTime":300,"buildId":"RrVYsIKVVNk8M3QoikY_G"}
