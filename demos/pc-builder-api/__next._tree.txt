@@ -1,4 +1,4 @@
-:HL["/demos/pc-builder-api/_next/static/chunks/3tfh44zz6l7xv.css","style"]
+:HL["/demos/pc-builder-api/_next/static/chunks/38tc15dhmcxhn.css","style"]
 :HL["/demos/pc-builder-api/_next/static/chunks/0fcfr3ycf3pkp.css","style"]
 :HL["https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap","style"]
-0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}},"staleTime":300,"buildId":"uLtmZvNOZCfdJK0gpMimg"}
+0:{"tree":{"name":"","param":null,"prefetchHints":4176,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}},"staleTime":300,"buildId":"Mz0gDRmZEV8X_ljNg4K8u"}
