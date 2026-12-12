@@ -1,0 +1,63 @@
+:root {
+  --bg: #080a0e; --surface: #10141b; --surface-raised: #151a23; --raised: rgb(255 255 255 / .045);
+  --input: #0c1016; --text: #eef1f4; --muted: #98a2ae; --line: rgb(238 241 244 / .1); --line-strong: rgb(238 241 244 / .2);
+  --accent: #e99a45; --accent-strong: #d4862f; --on-accent: #16100a; --ok: #63c989; --warn: #e2b95d;
+}
+body { background-image: linear-gradient(rgb(255 255 255 / .025) 1px, transparent 1px); background-size: 100% 44px; }
+.pos-hero-visual { position: relative; }
+.register { overflow: hidden; border-radius: 16px; }
+.register-top { display: flex; justify-content: space-between; align-items: center; padding: 14px 16px; border-bottom: 1px solid var(--line); background: #151a23; }
+.register-top strong { font: 650 14px/1 "Space Grotesk", sans-serif; }
+.register-top span { color: var(--muted); font: 500 11px/1 "IBM Plex Mono", monospace; }
+.register-body { display: grid; grid-template-columns: minmax(0, 1fr) 260px; min-height: 480px; }
+.product-pane { padding: 16px; border-right: 1px solid var(--line); }
+.pos-search { display: flex; align-items: center; gap: 10px; height: 42px; padding: 0 12px; border: 1px solid var(--line-strong); border-radius: 8px; background: var(--input); color: var(--muted); }
+.pos-search input { width: 100%; border: 0; outline: 0; background: transparent; color: var(--text); font-size: 14px; }
+.product-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 14px; }
+.product-key { min-height: 92px; padding: 12px; border: 1px solid var(--line); border-radius: 9px; background: var(--surface-raised); color: var(--text); text-align: left; transition: transform 140ms cubic-bezier(.22,1,.36,1), border-color 140ms cubic-bezier(.22,1,.36,1), background-color 140ms cubic-bezier(.22,1,.36,1); }
+.product-key:hover { transform: translateY(-1px); border-color: color-mix(in srgb, var(--accent) 52%, var(--line)); }
+.product-key:active { transform: translateY(1px); }
+.product-key .sku { display: inline-block; margin-bottom: 12px; color: var(--accent); font: 600 10px/1 "IBM Plex Mono", monospace; }
+.product-key b { display: block; font-size: 14px; line-height: 1.25; }
+.product-key span:last-child { display: block; margin-top: 8px; color: var(--muted); font: 500 12px/1 "IBM Plex Mono", monospace; }
+.product-key.hidden { display: none; }
+.ticket { display: flex; flex-direction: column; background: #0b0e13; }
+.ticket-head { padding: 16px 16px 12px; border-bottom: 1px dashed var(--line-strong); }
+.ticket-head h2 { font-size: 18px; letter-spacing: -.02em; }
+.ticket-head p { margin: 5px 0 0; color: var(--muted); font: 500 11px/1.4 "IBM Plex Mono", monospace; }
+.ticket-lines { flex: 1; padding: 12px 16px; }
+.ticket-line { display: grid; grid-template-columns: 28px 1fr auto; gap: 8px; padding: 9px 0; border-bottom: 1px dashed var(--line); font-size: 12.5px; animation: ticketIn 360ms cubic-bezier(.22,1,.36,1); }
+.ticket-line span:first-child, .ticket-line span:last-child { font-family: "IBM Plex Mono", monospace; }
+.ticket-line span:last-child { font-weight: 600; }
+@keyframes ticketIn { from { opacity: 0; transform: translateY(-6px); } }
+.ticket-empty { margin: 28px 0; color: var(--muted); font-size: 13px; text-align: center; }
+.ticket-total { padding: 14px 16px 16px; border-top: 1px solid var(--line-strong); }
+.total-row { display: flex; justify-content: space-between; align-items: end; margin-bottom: 14px; }
+.total-row span { color: var(--muted); font-size: 13px; }
+.total-row b { font: 650 28px/1 "Space Grotesk", sans-serif; font-variant-numeric: tabular-nums; }
+.sale-status { margin-top: 10px; color: var(--ok); font: 500 11px/1.3 "IBM Plex Mono", monospace; min-height: 15px; }
+.module-index { color: var(--accent); font: 600 11.5px/1 "IBM Plex Mono", monospace; }
+.module-card { min-height: 210px; display: flex; flex-direction: column; }
+.module-card ul { margin: auto 0 0; padding: 14px 0 0; list-style: none; border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; }
+.module-card li { padding: 4px 0; }
+.flow-rail { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; }
+.flow-step { position: relative; min-height: 190px; padding: 20px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); }
+.flow-step:not(:last-child)::after { content: ""; position: absolute; top: 38px; right: -13px; width: 13px; height: 1px; background: var(--line-strong); }
+.flow-step .num { color: var(--accent); font: 600 11px/1 "IBM Plex Mono", monospace; }
+.flow-step h3 { margin-top: 24px; font-size: 18px; }
+.flow-step p { color: var(--muted); font-size: 13.5px; }
+.workbench { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.work-order { padding: 18px; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); }
+.work-order header { display: flex; justify-content: space-between; gap: 12px; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
+.work-order dl { display: grid; grid-template-columns: auto 1fr; gap: 7px 14px; margin: 14px 0 0; font-size: 13px; }
+.work-order dt { color: var(--muted); } .work-order dd { margin: 0; font-family: "IBM Plex Mono", monospace; }
+.hardware-diagram { position: relative; min-height: 430px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); overflow: hidden; }
+.hardware-diagram::before { content: ""; position: absolute; inset: 32px; border: 1px dashed var(--line-strong); border-radius: 10px; }
+.hardware-node { position: absolute; min-width: 130px; padding: 12px 14px; border: 1px solid var(--line-strong); border-radius: 8px; background: #151a23; }
+.hardware-node b { display: block; font-size: 13px; }
+.hardware-node span { color: var(--muted); font: 500 10.5px/1.4 "IBM Plex Mono", monospace; }
+.hardware-node.center { left: 50%; top: 50%; transform: translate(-50%, -50%); border-color: var(--accent); }
+.hardware-node.n1 { left: 8%; top: 14%; } .hardware-node.n2 { right: 8%; top: 14%; }
+.hardware-node.n3 { left: 8%; bottom: 14%; } .hardware-node.n4 { right: 8%; bottom: 14%; }
+@media (max-width: 980px) { .register-body, .workbench { grid-template-columns: 1fr; } .ticket { min-height: 330px; } .flow-rail { grid-template-columns: 1fr; } .flow-step:not(:last-child)::after { display: none; } }
+@media (max-width: 560px) { .product-grid { grid-template-columns: 1fr; } .hardware-node { position: static; margin: 14px; transform: none !important; } .hardware-diagram { min-height: 0; padding: 8px 0; } .hardware-diagram::before { display: none; } }

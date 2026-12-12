@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Workflow | DPC POS</title>
+  <meta name="description" content="Follow a custom PC sale from quotation through build, quality control, pickup and warranty.">
+  <link rel="stylesheet" href="../assets/demo-shared.css"><link rel="stylesheet" href="pos.css">
+</head>
+<body>
+<header class="site-header"><div class="container nav-wrap"><a class="brand" href="index.html"><span class="brand-mark">D</span><span>DPC POS<small>PC RETAIL OPERATIONS</small></span></a><nav class="site-nav"><a href="index.html">Overview</a><a href="modules.html">Modules</a><a class="active" href="workflow.html">Workflow</a><a href="contact.html">Contact</a><a class="btn small nav-cta" href="contact.html">Request access</a></nav></div></header>
+<main>
+  <section class="hero">
+    <div class="container">
+      <p class="eyebrow">SALE TO SERVICE WORKFLOW</p>
+      <h1>A quotation should not disappear after the customer says yes</h1>
+      <p class="lede">This demo follows one custom build through the full operating chain. Each step updates the same order, stock and customer record instead of creating a separate copy.</p>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="container">
+      <div class="flow-rail">
+        <article class="flow-step"><span class="num">01</span><h3>Quote approved</h3><p>The customer accepts a build quote. Parts are checked against live stock and supplier alternatives.</p></article>
+        <article class="flow-step"><span class="num">02</span><h3>Deposit taken</h3><p>The counter records a deposit, opens a build order and reserves the exact components.</p></article>
+        <article class="flow-step"><span class="num">03</span><h3>Bench assembly</h3><p>The technician sees required parts, assembly notes, customer requests and time expectations.</p></article>
+        <article class="flow-step"><span class="num">04</span><h3>QC and burn-in</h3><p>POST checks, thermals, storage health, cable photos and final notes are attached to the job.</p></article>
+        <article class="flow-step"><span class="num">05</span><h3>Pickup and warranty</h3><p>The balance is paid, serials move to the customer record and warranty coverage starts.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head"><div class="rule-title"><p class="eyebrow">LIVE WORK ORDERS</p><h2>What the bench sees during the day</h2></div><p>Compact operational cards prioritize the next action, not decoration. Status, parts and customer promises stay visible together.</p></div>
+      <div class="workbench">
+        <article class="work-order"><header><div><b>WO-1042 · Compact gaming build</b><p class="muted" style="margin:4px 0 0">Customer: J. Ramos</p></div><span class="mono" style="color:var(--accent)">QC</span></header><dl><dt>Due</dt><dd>Today 17:30</dd><dt>Parts</dt><dd>8 / 8 reserved</dd><dt>Blocker</dt><dd>None</dd><dt>Next</dt><dd>Thermal photos</dd></dl></article>
+        <article class="work-order"><header><div><b>WO-1043 · Office replacement</b><p class="muted" style="margin:4px 0 0">Customer: Northlane Clinic</p></div><span class="mono" style="color:var(--warn)">WAITING</span></header><dl><dt>Due</dt><dd>Tomorrow 11:00</dd><dt>Parts</dt><dd>5 / 6 reserved</dd><dt>Blocker</dt><dd>PSU arriving</dd><dt>Next</dt><dd>Receive delivery</dd></dl></article>
+        <article class="work-order"><header><div><b>SV-2210 · GPU no display</b><p class="muted" style="margin:4px 0 0">Customer: M. Tan</p></div><span class="mono" style="color:var(--accent)">TESTING</span></header><dl><dt>Intake</dt><dd>09:42</dd><dt>Serial</dt><dd>SN-4721-88Q</dd><dt>Warranty</dt><dd>Valid until 2027-04</dd><dt>Next</dt><dd>Bench PSU test</dd></dl></article>
+        <article class="work-order"><header><div><b>WO-1044 · White workstation</b><p class="muted" style="margin:4px 0 0">Customer: A. Velasco</p></div><span class="mono">ASSEMBLY</span></header><dl><dt>Due</dt><dd>Friday 15:00</dd><dt>Parts</dt><dd>9 / 9 reserved</dd><dt>Blocker</dt><dd>None</dd><dt>Next</dt><dd>Cable management</dd></dl></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head"><div class="rule-title"><p class="eyebrow">CONTROLS</p><h2>Small checks prevent expensive confusion</h2></div></div>
+      <ul class="hairline-list">
+        <li><span class="idx">01</span><b>Reserved stock cannot be sold twice</b><span>counter and bench share allocation state</span></li>
+        <li><span class="idx">02</span><b>Serial scans are required at receiving and release</b><span>warranty lookup stays reliable</span></li>
+        <li><span class="idx">03</span><b>Deposits and balances reconcile to the same order</b><span>cashier and owner see one amount</span></li>
+        <li><span class="idx">04</span><b>Technician notes attach to the service history</b><span>future repairs start with context</span></li>
+      </ul>
+    </div>
+  </section>
+</main>
+<footer class="site-footer"><div class="container footer-grid"><span>DPC POS public demo</span><span>Built by Vanflame</span></div></footer>
+<script src="../assets/demo-shared.js" defer></script>
+</body>
+</html>

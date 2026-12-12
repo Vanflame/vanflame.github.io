@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Catalog | Pharma Direct</title>
+  <meta name="description" content="Wholesale pharmaceutical catalog with margin, stock and cold-chain context.">
+  <link rel="stylesheet" href="../assets/demo-shared.css"><link rel="stylesheet" href="pharma.css">
+</head>
+<body>
+<header class="site-header"><div class="container nav-wrap"><a class="brand" href="index.html"><span class="brand-mark">P</span><span>Pharma Direct<small>B2B ORDERING WORKSPACE</small></span></a><nav class="site-nav"><a href="index.html">Overview</a><a class="active" href="catalog.html">Catalog</a><a href="orders.html">Orders</a><a href="compliance.html">Compliance</a><a href="contact.html">Contact</a><a class="btn small nav-cta" href="#catalog-table">Filter catalog</a></nav></div></header>
+<main>
+  <section class="hero">
+    <div class="container">
+      <p class="eyebrow">WHOLESALE CATALOG</p>
+      <h1>Procurement data dense enough for repeat buying</h1>
+      <p class="lede">The catalog favors scanning over decoration: molecule, composition, manufacturer, pack, stock state, landed price and margin stay on one line wherever possible.</p>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0" data-catalog-page>
+    <div class="container">
+      <div class="catalog-tools" id="catalog-table">
+        <input data-filter-q type="search" placeholder="Search molecule, brand, salt or manufacturer" aria-label="Search catalog">
+        <select data-filter-type aria-label="Type"><option value="">All types</option><option value="acute">Acute</option><option value="chronic">Chronic</option><option value="biologic">Biologic</option></select>
+        <select data-filter-chain aria-label="Cold chain"><option value="">Any chain</option><option value="ambient">Ambient</option><option value="cold">Cold chain</option></select>
+        <button class="btn secondary" type="button">Export shortlist</button>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Molecule</th><th>Composition</th><th>Manufacturer</th><th>Pack</th><th>Stock</th><th>Margin</th><th>Landed price</th><th>Action</th></tr></thead>
+          <tbody>
+            <tr data-type="acute" data-chain="ambient"><td><b>Augmentin 625 Duo</b><br><span class="pack">Fast mover</span></td><td>Amoxicillin 500mg + Clavulanic 125mg</td><td>GlaxoSmithKline</td><td class="pack">10 + 1 free</td><td><i class="status-dot"></i>Factory</td><td class="margin-good">36.6%</td><td class="mono">₹147.27</td><td><button class="btn small secondary">Add</button></td></tr>
+            <tr data-type="chronic" data-chain="ambient"><td><b>Pan-D Capsule</b><br><span class="pack">High demand</span></td><td>Pantoprazole 40mg + Domperidone 30mg</td><td>Alkem Laboratories</td><td class="pack">20 + 2 free</td><td><i class="status-dot"></i>Factory</td><td class="margin-good">34.6%</td><td class="mono">₹148.06</td><td><button class="btn small secondary">Add</button></td></tr>
+            <tr data-type="acute" data-chain="ambient"><td><b>Dolo 650 Strip</b><br><span class="pack">Best margin</span></td><td>Paracetamol IP 650mg</td><td>Micro Labs</td><td class="pack">50 + 5 free</td><td><i class="status-dot"></i>Stockist</td><td class="margin-good">41.8%</td><td class="mono">₹22.40</td><td><button class="btn small secondary">Add</button></td></tr>
+            <tr data-type="chronic" data-chain="ambient"><td><b>Telma 40 Tablet</b><br><span class="pack">Cardio top</span></td><td>Telmisartan IP 40mg</td><td>Glenmark Pharma</td><td class="pack">10 + 1 free</td><td><i class="status-dot"></i>Stockist</td><td class="margin-good">36.3%</td><td class="mono">₹161.40</td><td><button class="btn small secondary">Add</button></td></tr>
+            <tr data-type="biologic" data-chain="cold"><td><b>Human Mixtard 30/70</b><br><span class="pack">2°C to 8°C</span></td><td>Biphasic isophane insulin 30/70</td><td>Novo Nordisk</td><td class="pack">10ml vial</td><td><i class="status-dot warn"></i>Depot</td><td class="margin-good">35.8%</td><td class="mono">₹138.68</td><td><button class="btn small secondary">Add</button></td></tr>
+            <tr data-type="biologic" data-chain="cold"><td><b>Lantus SoloStar</b><br><span class="pack">2°C to 8°C</span></td><td>Insulin glargine 100 IU/ml</td><td>Sanofi India</td><td class="pack">3ml pen</td><td><i class="status-dot warn"></i>Depot</td><td class="margin-good">42.8%</td><td class="mono">₹486.50</td><td><button class="btn small secondary">Add</button></td></tr>
+            <tr data-type="chronic" data-chain="ambient"><td><b>Calpol 650</b><br><span class="pack">Chronic refill</span></td><td>Paracetamol IP 650mg</td><td>GSK Consumer</td><td class="pack">15 tablets</td><td><i class="status-dot"></i>Factory</td><td class="margin-good">28.4%</td><td class="mono">₹24.90</td><td><button class="btn small secondary">Add</button></td></tr>
+            <tr data-type="acute" data-chain="ambient"><td><b>Azithral 500</b><br><span class="pack">Acute therapy</span></td><td>Azithromycin IP 500mg</td><td>Alembic Pharma</td><td class="pack">5 tablets</td><td><i class="status-dot"></i>Stockist</td><td class="margin-good">32.1%</td><td class="mono">₹89.20</td><td><button class="btn small secondary">Add</button></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head"><div class="rule-title"><p class="eyebrow">CATALOG RULES</p><h2>What a buyer needs before adding quantity</h2></div></div>
+      <ul class="hairline-list">
+        <li><span class="idx">01</span><b>Margin includes free quantity where applicable</b><span>landed cost stays comparable</span></li>
+        <li><span class="idx">02</span><b>Cold-chain rows carry handling state</b><span>packing and dispatch constraints are visible</span></li>
+        <li><span class="idx">03</span><b>Stock source is explicit</b><span>factory, stockist or depot</span></li>
+        <li><span class="idx">04</span><b>Manufacturer and composition stay together</b><span>substitution decisions need both</span></li>
+      </ul>
+    </div>
+  </section>
+</main>
+<footer class="site-footer"><div class="container footer-grid"><span>Pharma Direct public demo</span><span>Built by Vanflame</span></div></footer>
+<script src="../assets/demo-shared.js" defer></script>
+</body>
+</html>

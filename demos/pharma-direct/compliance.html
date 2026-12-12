@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Compliance | Pharma Direct</title>
+  <meta name="description" content="License, tax invoice and controlled dispatch compliance flow for B2B pharmaceutical ordering.">
+  <link rel="stylesheet" href="../assets/demo-shared.css"><link rel="stylesheet" href="pharma.css">
+</head>
+<body>
+<header class="site-header"><div class="container nav-wrap"><a class="brand" href="index.html"><span class="brand-mark">P</span><span>Pharma Direct<small>B2B ORDERING WORKSPACE</small></span></a><nav class="site-nav"><a href="index.html">Overview</a><a href="catalog.html">Catalog</a><a href="orders.html">Orders</a><a class="active" href="compliance.html">Compliance</a><a href="contact.html">Contact</a><a class="btn small nav-cta" href="contact.html">Request access</a></nav></div></header>
+<main>
+  <section class="hero">
+    <div class="container">
+      <p class="eyebrow">COMPLIANCE LAYER</p>
+      <h1>Regulated ordering needs records that survive the transaction</h1>
+      <p class="lede">Licenses, tax fields, batch details, cold-chain handling and invoice history are operational data. They belong in the ordering system, not in a folder rebuilt after the fact.</p>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="container compliance-grid">
+      <div>
+        <div class="rule-title"><p class="eyebrow">ACCOUNT AC-0192</p><h2>Verification checklist</h2></div>
+        <ul class="check-list" style="margin-top:28px">
+          <li><b>Drug license Form 20/21</b><span>VERIFIED</span></li>
+          <li><b>GST registration</b><span>ACTIVE</span></li>
+          <li><b>Retail pharmacy profile</b><span>VERIFIED</span></li>
+          <li class="pending"><b>Cold-chain delivery acknowledgement</b><span>REVIEW</span></li>
+          <li><b>Credit account approval</b><span>ACTIVE</span></li>
+        </ul>
+      </div>
+      <div class="invoice" aria-label="Invoice preview">
+        <div class="invoice-head"><div><h3>Tax invoice draft</h3><p style="margin:4px 0 0;color:#5b676e">Pharma Direct Wholesale · PO-240118</p></div><div class="mono" style="text-align:right;font-size:12px">INV-DRAFT-118<br>18 Jan 2026</div></div>
+        <table>
+          <thead><tr><th>Item</th><th>Batch</th><th>Qty</th><th>Rate</th><th>Amount</th></tr></thead>
+          <tbody>
+            <tr><td>Augmentin 625 Duo</td><td>AX-8842</td><td>30</td><td>₹147.27</td><td>₹4,418.10</td></tr>
+            <tr><td>Dolo 650 Strip</td><td>DL-2210</td><td>100</td><td>₹22.40</td><td>₹2,240.00</td></tr>
+            <tr><td>Human Mixtard 30/70</td><td>HM-7718</td><td>20</td><td>₹138.68</td><td>₹2,773.60</td></tr>
+            <tr><td colspan="4">GST 12%</td><td>₹1,131.80</td></tr>
+            <tr><td colspan="4"><b>Total</b></td><td><b>₹10,563.50</b></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head"><div class="rule-title"><p class="eyebrow">CONTROL POINTS</p><h2>Checks happen before dispatch, not after a dispute</h2></div></div>
+      <div class="card-grid">
+        <article class="info-card"><span class="num">01</span><h3>License state gates ordering</h3><p>Expired or missing account documents place orders into review instead of letting them pass silently.</p></article>
+        <article class="info-card"><span class="num">02</span><h3>Batch fields are structured</h3><p>Batch, expiry and manufacturer data are part of invoice rows, not free-text notes.</p></article>
+        <article class="info-card"><span class="num">03</span><h3>Tax totals are reproducible</h3><p>GST calculations are visible at line and invoice level so account teams can reconcile quickly.</p></article>
+        <article class="info-card"><span class="num">04</span><h3>Cold-chain acknowledgement</h3><p>Temperature-sensitive orders carry handling confirmation through packing and delivery.</p></article>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer"><div class="container footer-grid"><span>Pharma Direct public demo</span><span>Built by Vanflame</span></div></footer>
+<script src="../assets/demo-shared.js" defer></script>
+</body>
+</html>

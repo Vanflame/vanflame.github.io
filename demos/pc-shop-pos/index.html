@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DPC POS | PC retail operations demo</title>
+  <meta name="description" content="A point-of-sale, inventory, build and service operations demo for custom PC retailers.">
+  <link rel="stylesheet" href="../assets/demo-shared.css">
+  <link rel="stylesheet" href="pos.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html"><span class="brand-mark">D</span><span>DPC POS<small>PC RETAIL OPERATIONS</small></span></a>
+      <nav class="site-nav" aria-label="Primary">
+        <a class="active" href="index.html">Overview</a>
+        <a href="modules.html">Modules</a>
+        <a href="workflow.html">Workflow</a>
+        <a href="contact.html">Contact</a>
+        <a class="btn small nav-cta" href="#register-demo">Try the register</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">POS OPERATIONS / CUSTOM PC RETAIL</p>
+          <h1>The counter, build bench and service desk in one system</h1>
+          <p class="lede">DPC POS is a working concept for computer shops that sell parts, assemble systems, manage quotations and handle service work without splitting the day across spreadsheets and chat threads.</p>
+          <div class="actions">
+            <a class="btn" href="modules.html">See the modules</a>
+            <a class="btn secondary" href="workflow.html">Follow a work order</a>
+          </div>
+          <div class="stat-row">
+            <div class="stat"><b><span data-count="6">0</span></b><span>connected operations modules</span></div>
+            <div class="stat"><b><span data-count="42">0</span>s</b><span>typical counter checkout in the demo flow</span></div>
+            <div class="stat"><b><span data-count="1">0</span></b><span>shared stock ledger for sales and builds</span></div>
+          </div>
+        </div>
+
+        <div class="pos-hero-visual" id="register-demo">
+          <div class="panel register" data-pos-register>
+            <div class="register-top"><strong>Front counter</strong><span>REG-01 · SHIFT B</span></div>
+            <div class="register-body">
+              <div class="product-pane">
+                <label class="pos-search"><span>⌕</span><input data-pos-search type="search" placeholder="Search SKU, serial or product" aria-label="Search products"></label>
+                <div class="product-grid">
+                  <button class="product-key" data-name="Ryzen 7 7800X3D" data-price="23900" data-sku="CPU-7800X3D"><span class="sku">CPU</span><b>Ryzen 7 7800X3D</b><span>₱23,900</span></button>
+                  <button class="product-key" data-name="RTX 4070 Super" data-price="38500" data-sku="GPU-4070S"><span class="sku">GPU</span><b>RTX 4070 Super</b><span>₱38,500</span></button>
+                  <button class="product-key" data-name="32GB DDR5 6000" data-price="6200" data-sku="RAM-DDR5-32"><span class="sku">RAM</span><b>32GB DDR5 6000</b><span>₱6,200</span></button>
+                  <button class="product-key" data-name="2TB NVMe Gen4" data-price="7800" data-sku="SSD-NVME-2T"><span class="sku">SSD</span><b>2TB NVMe Gen4</b><span>₱7,800</span></button>
+                  <button class="product-key" data-name="Assembly and cable management" data-price="1500" data-sku="SVC-ASM-CM"><span class="sku">SVC</span><b>Assembly and cable management</b><span>₱1,500</span></button>
+                  <button class="product-key" data-name="Two year extended warranty" data-price="2500" data-sku="WTY-2YR"><span class="sku">WTY</span><b>Two year extended warranty</b><span>₱2,500</span></button>
+                </div>
+              </div>
+              <aside class="ticket" aria-label="Current sale">
+                <div class="ticket-head"><h2>Current sale #<span data-sale-no>00428</span></h2><p>Cashier drawer 2 · walk-in customer</p></div>
+                <div class="ticket-lines"></div>
+                <div class="ticket-total">
+                  <div class="total-row"><span>Total</span><b data-pos-total>₱0</b></div>
+                  <button class="btn" data-pos-charge type="button">Charge</button>
+                  <button class="btn secondary small" data-pos-clear type="button" style="margin-top:8px;width:100%">Clear ticket</button>
+                  <p class="sale-status" aria-live="polite"></p>
+                </div>
+              </aside>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div class="rule-title"><p class="eyebrow">WHY IT EXISTS</p><h2>PC retail has inventory problems generic POS systems do not model</h2></div>
+          <p>Parts become complete systems. Services become line items. A quotation can turn into a build order. Serials, warranties and technician notes matter after the sale.</p>
+        </div>
+        <div class="card-grid">
+          <article class="info-card"><span class="num">01</span><h3>Stock is consumed by builds</h3><p>Selling a completed PC can reserve or consume the exact CPU, board, memory and storage inside it, keeping shelf stock honest.</p></article>
+          <article class="info-card"><span class="num">02</span><h3>Service is part of the sale</h3><p>Assembly, diagnostics, warranty and repair work live beside the receipt instead of in a separate notebook.</p></article>
+          <article class="info-card"><span class="num">03</span><h3>Quotations become operations</h3><p>A customer-approved quote can convert into a reserved build, purchasing task or counter sale without retyping line items.</p></article>
+          <article class="info-card"><span class="num">04</span><h3>Serials stay traceable</h3><p>High-value components keep serial numbers attached from receiving through sale, service and warranty claims.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div class="rule-title"><p class="eyebrow">OPERATING RECORD</p><h2>One sale can create three kinds of work</h2></div>
+          <a class="btn secondary" href="workflow.html">Open the workflow</a>
+        </div>
+        <ul class="hairline-list">
+          <li><span class="idx">A</span><b>Counter receipt</b><span>payment, drawer, tax and customer copy</span></li>
+          <li><span class="idx">B</span><b>Build order</b><span>parts reservation, technician queue and QC checklist</span></li>
+          <li><span class="idx">C</span><b>After-sales record</b><span>serials, warranty dates and service history</span></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-grid"><span>DPC POS public demo</span><span>Built by Vanflame</span></div></footer>
+  <script src="../assets/demo-shared.js" defer></script>
+</body>
+</html>

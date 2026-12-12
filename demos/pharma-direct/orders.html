@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Orders | Pharma Direct</title>
+  <meta name="description" content="Purchase order tracking, invoice and dispatch workflow for B2B pharmaceutical ordering.">
+  <link rel="stylesheet" href="../assets/demo-shared.css"><link rel="stylesheet" href="pharma.css">
+</head>
+<body>
+<header class="site-header"><div class="container nav-wrap"><a class="brand" href="index.html"><span class="brand-mark">P</span><span>Pharma Direct<small>B2B ORDERING WORKSPACE</small></span></a><nav class="site-nav"><a href="index.html">Overview</a><a href="catalog.html">Catalog</a><a class="active" href="orders.html">Orders</a><a href="compliance.html">Compliance</a><a href="contact.html">Contact</a><a class="btn small nav-cta" href="catalog.html">Create order</a></nav></div></header>
+<main>
+  <section class="hero">
+    <div class="container">
+      <p class="eyebrow">ORDER OPERATIONS</p>
+      <h1>Every purchase order carries a state, not just a number</h1>
+      <p class="lede">Pharmacies need to know whether stock is confirmed, substituted, packed, dispatched or waiting for a compliance document. The order record is built around those operational states.</p>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="container">
+      <div class="section-head"><div class="rule-title"><p class="eyebrow">PO-240118</p><h2>Ambient and cold-chain mixed order</h2></div><span class="mono muted">Account AC-0192 · Mumbai depot</span></div>
+      <div class="timeline">
+        <article class="timeline-step done"><h3>Submitted</h3><p>Order received with account limit check passed.</p></article>
+        <article class="timeline-step done"><h3>Stock confirmed</h3><p>8 of 9 lines confirmed. One substitution proposed.</p></article>
+        <article class="timeline-step done"><h3>Invoice drafted</h3><p>GST 12% calculated. Batch fields reserved.</p></article>
+        <article class="timeline-step"><h3>Packing</h3><p>Cold-chain items moved to insulated gel packing.</p></article>
+        <article class="timeline-step"><h3>Dispatch</h3><p>Express stockist lane target is four hours.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head"><div class="rule-title"><p class="eyebrow">ORDER LINES</p><h2>Line-level substitutions and short supply stay visible</h2></div></div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Line</th><th>Molecule</th><th>Pack</th><th>Qty</th><th>State</th><th>Rate</th><th>Amount</th></tr></thead>
+          <tbody>
+            <tr><td class="mono">01</td><td>Augmentin 625 Duo</td><td class="pack">10 + 1 free</td><td class="mono">30</td><td><i class="status-dot"></i>Confirmed</td><td class="mono">₹147.27</td><td class="mono">₹4,418.10</td></tr>
+            <tr><td class="mono">02</td><td>Pan-D Capsule</td><td class="pack">20 + 2 free</td><td class="mono">20</td><td><i class="status-dot"></i>Confirmed</td><td class="mono">₹148.06</td><td class="mono">₹2,961.20</td></tr>
+            <tr><td class="mono">03</td><td>Dolo 650 Strip</td><td class="pack">50 + 5 free</td><td class="mono">100</td><td><i class="status-dot"></i>Confirmed</td><td class="mono">₹22.40</td><td class="mono">₹2,240.00</td></tr>
+            <tr><td class="mono">04</td><td>Human Mixtard 30/70</td><td class="pack">10ml vial</td><td class="mono">20</td><td><i class="status-dot warn"></i>Cold packing</td><td class="mono">₹138.68</td><td class="mono">₹2,773.60</td></tr>
+            <tr><td class="mono">05</td><td>Azithral 500</td><td class="pack">5 tablets</td><td class="mono">40</td><td><i class="status-dot warn"></i>Substitution proposed</td><td class="mono">₹89.20</td><td class="mono">₹3,568.00</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head"><div class="rule-title"><p class="eyebrow">DISPATCH RULES</p><h2>Operational exceptions are part of the model</h2></div></div>
+      <ul class="hairline-list">
+        <li><span class="idx">01</span><b>Substitution requires account approval</b><span>no silent brand switches</span></li>
+        <li><span class="idx">02</span><b>Cold-chain lines can split the shipment</b><span>temperature-sensitive stock stays controlled</span></li>
+        <li><span class="idx">03</span><b>Invoice and e-way bill data lock after dispatch</b><span>audit trail remains stable</span></li>
+        <li><span class="idx">04</span><b>Partial fulfillment is explicit</b><span>short supply does not disappear from the order</span></li>
+      </ul>
+    </div>
+  </section>
+</main>
+<footer class="site-footer"><div class="container footer-grid"><span>Pharma Direct public demo</span><span>Built by Vanflame</span></div></footer>
+<script src="../assets/demo-shared.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pharma Direct | B2B pharmaceutical ordering demo</title>
+  <meta name="description" content="A compliance-aware B2B pharmaceutical catalog, purchase order and dispatch workflow demo.">
+  <link rel="stylesheet" href="../assets/demo-shared.css"><link rel="stylesheet" href="pharma.css">
+</head>
+<body>
+<header class="site-header"><div class="container nav-wrap"><a class="brand" href="index.html"><span class="brand-mark">P</span><span>Pharma Direct<small>B2B ORDERING WORKSPACE</small></span></a><nav class="site-nav"><a class="active" href="index.html">Overview</a><a href="catalog.html">Catalog</a><a href="orders.html">Orders</a><a href="compliance.html">Compliance</a><a href="contact.html">Contact</a><a class="btn small nav-cta" href="catalog.html">Open catalog</a></nav></div></header>
+<main>
+  <section class="hero">
+    <div class="container">
+      <div class="ops-strip">
+        <div class="ops-item"><span>ACCOUNT LIMIT</span><b>₹5,00,000 available</b></div>
+        <div class="ops-item"><span>TAX STATUS</span><b><i class="status-dot"></i>Form 20/21 verified</b></div>
+        <div class="ops-item"><span>DISPATCH WINDOW</span><b>24h factory · 4h stockist</b></div>
+      </div>
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">WHOLESALE PROCUREMENT / REGULATED SUPPLY</p>
+          <h1>Pharmacy ordering with tax, stock and dispatch context in one place</h1>
+          <p class="lede">Pharma Direct is a B2B ordering concept for pharmacies that need live wholesale pricing, controlled account limits, compliant invoices and clear delivery promises before they commit a purchase order.</p>
+          <div class="actions"><a class="btn" href="catalog.html">Browse the catalog</a><a class="btn secondary" href="compliance.html">Review compliance flow</a></div>
+          <div class="stat-row">
+            <div class="stat"><b><span data-count="12">0</span>%</b><span>tax-aware invoice calculation in the demo</span></div>
+            <div class="stat"><b><span data-count="4">0</span>h</b><span>express stockist dispatch lane</span></div>
+            <div class="stat"><b><span data-count="2">0</span>°</b><span>minimum cold-chain monitoring band</span></div>
+          </div>
+        </div>
+
+        <div class="panel order-demo" data-pharma-order>
+          <div class="order-head"><strong>Purchase order pad</strong><span>DEPOT MUM-20 · LIVE DEMO</span></div>
+          <div class="order-body">
+            <div class="catalog-pane">
+              <input class="catalog-search" data-catalog-search type="search" placeholder="Search molecules, brands or salt" aria-label="Search catalog">
+              <div class="catalog-list">
+                <button class="catalog-row" data-name="Augmentin 625 Duo" data-price="147.27" data-pack="10"><span><b>Augmentin 625 Duo</b><small>Amoxicillin 500mg + Clavulanic 125mg</small></span><span class="margin">36.6% margin</span><span class="price">₹147.27</span></button>
+                <button class="catalog-row" data-name="Pan-D Capsule" data-price="148.06" data-pack="10"><span><b>Pan-D Capsule</b><small>Pantoprazole 40mg + Domperidone 30mg</small></span><span class="margin">34.6% margin</span><span class="price">₹148.06</span></button>
+                <button class="catalog-row" data-name="Dolo 650 Strip" data-price="22.40" data-pack="15"><span><b>Dolo 650 Strip</b><small>Paracetamol IP 650mg</small></span><span class="margin">41.8% margin</span><span class="price">₹22.40</span></button>
+                <button class="catalog-row" data-name="Telma 40 Tablet" data-price="161.40" data-pack="10"><span><b>Telma 40 Tablet</b><small>Telmisartan IP 40mg</small></span><span class="margin">36.3% margin</span><span class="price">₹161.40</span></button>
+                <button class="catalog-row" data-name="Human Mixtard 30/70" data-price="138.68" data-pack="5"><span><b>Human Mixtard 30/70</b><small>Biphasic isophane insulin · cold chain</small></span><span class="margin">35.8% margin</span><span class="price">₹138.68</span></button>
+              </div>
+            </div>
+            <aside class="order-slip">
+              <div class="slip-head"><h2>Draft purchase order</h2><p>Account credit checked · tax calculated</p></div>
+              <div class="slip-lines"></div>
+              <div class="slip-total">
+                <div class="tax-row"><span>GST 12%</span><span data-order-tax>₹0.00</span></div>
+                <div class="total-row"><span>Total</span><b data-order-total>₹0.00</b></div>
+                <button class="btn" data-order-submit type="button">Submit purchase order</button>
+                <p class="order-status" aria-live="polite"></p>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head"><div class="rule-title"><p class="eyebrow">OPERATING PRINCIPLE</p><h2>Price is only useful when the account, tax and delivery state are visible</h2></div><p>A wholesale catalog is not a consumer storefront. It is a procurement surface for repeat purchasing, credit control and regulated documentation.</p></div>
+      <div class="card-grid">
+        <article class="info-card"><span class="num">01</span><h3>Account-aware ordering</h3><p>Credit limits, outstanding balance and order holds are part of the buying flow instead of a back-office surprise.</p></article>
+        <article class="info-card"><span class="num">02</span><h3>Margin before checkout</h3><p>Retail margin, free quantities and landed cost stay visible while the pharmacist chooses molecules.</p></article>
+        <article class="info-card"><span class="num">03</span><h3>Compliance built in</h3><p>Drug license status, tax invoice data and batch documentation are tied to orders and accounts.</p></article>
+        <article class="info-card"><span class="num">04</span><h3>Cold-chain visibility</h3><p>Insulin and biologics carry temperature handling flags through cart, packing and dispatch.</p></article>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer"><div class="container footer-grid"><span>Pharma Direct public demo</span><span>Built by Vanflame</span></div></footer>
+<script src="../assets/demo-shared.js" defer></script>
+</body>
+</html>
